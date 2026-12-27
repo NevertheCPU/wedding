@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Dinner
-image: assets/images/pic01.jpg
+image: assets/images/D31A6405.jpg
 nav-menu: true
 ---
 

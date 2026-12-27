@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Venue Info
-image: assets/images/pic01.jpg
+image: assets/images/D31A6304.jpg
 nav-menu: true
 ---
 
