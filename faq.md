@@ -1,7 +1,7 @@
 ---
 layout: landing
 title: Important Information
-image: assets/images/pic01.jpg
+image: assets/images/D31A6165.jpg
 nav-menu: true
 ---
 
