@@ -1,7 +1,7 @@
 ---
 layout: page-redirect
 title: RSVP
-image: assets/images/pic01.jpg
+image: assets/images/D31A6052.jpg
 nav-menu: true
 redirect: https://partiful.com/e/qw4k2uJXsbYi513A7SFa?c=qY3O1ee8
 ---
