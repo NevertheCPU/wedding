@@ -29,7 +29,7 @@ nav-menu: true
 				<header class="major">
 					<h3>Dress Code</h3>
 				</header>
-				<p>Dress in your best Smart Casual attire.</p>
+				<p>Dress in your best Garden Formal attire.</p>
 			</div>
 		</div>
 	</section>
